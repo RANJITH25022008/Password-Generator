@@ -1,0 +1,167 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f3f6fb;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.container {
+  width: min(100%, 540px);
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  text-align: center;
+}
+
+.generator-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 24px 60px rgba(31, 41, 55, 0.08);
+  display: grid;
+  gap: 18px;
+}
+
+.output-panel label,
+.controls label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.password-box {
+  min-height: 72px;
+  border-radius: 18px;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  background: #f8fafc;
+  font-family: monospace;
+  font-size: 1rem;
+  word-break: break-all;
+}
+
+.controls {
+  display: grid;
+  gap: 18px;
+}
+
+#lengthRange {
+  width: 100%;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #f9fafb;
+  cursor: pointer;
+}
+
+.options input {
+  accent-color: #2563eb;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.primary {
+  background: #2563eb;
+  color: white;
+}
+
+.secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.strength-panel {
+  display: grid;
+  gap: 10px;
+}
+
+#strengthLabel {
+  font-weight: 700;
+}
+
+.strength-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.strength-bar::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #34d399, #1d4ed8);
+  transition: width 0.25s ease;
+}
+
+.saved-panel {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+#savedPassword {
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+@media (max-width: 480px) {
+  .options {
+    grid-template-columns: 1fr;
+  }
+  .button-row {
+    grid-template-columns: 1fr;
+  }
+}

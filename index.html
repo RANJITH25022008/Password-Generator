@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator Tool</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Password Generator</h1>
+
+    <section class="generator-card">
+      <div class="output-panel">
+        <label for="passwordOutput">Generated Password</label>
+        <div class="password-box" id="passwordOutput" aria-live="polite">-</div>
+      </div>
+
+      <div class="controls">
+        <label for="lengthRange">Password length: <span id="lengthValue">16</span></label>
+        <input type="range" id="lengthRange" min="8" max="32" value="16" />
+
+        <div class="options">
+          <label><input type="checkbox" id="includeLower" checked /> Lowercase</label>
+          <label><input type="checkbox" id="includeUpper" checked /> Uppercase</label>
+          <label><input type="checkbox" id="includeNumbers" checked /> Numbers</label>
+          <label><input type="checkbox" id="includeSymbols" checked /> Symbols</label>
+        </div>
+
+        <div class="button-row">
+          <button id="generateBtn" class="primary">Generate</button>
+          <button id="copyBtn" class="secondary">Copy</button>
+        </div>
+
+        <div class="strength-panel">
+          <span>Password strength:</span>
+          <span id="strengthLabel">-</span>
+          <div class="strength-bar" id="strengthBar"></div>
+        </div>
+
+        <div class="saved-panel">
+          <span>Last saved password:</span>
+          <div id="savedPassword">None</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+git 
